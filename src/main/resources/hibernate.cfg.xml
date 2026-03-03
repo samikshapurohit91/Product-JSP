@@ -6,11 +6,11 @@
 		
 		<property name ="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
 		
-		<property name="hibernate.connection.url">jdbc:mysql://localhost:3306/productDb1</property>
+		<property name="hibernate.connection.url">jdbc:mysql://localhost:3306/Your_DB_Name</property>
 		
-		<property name = "connection.username">root</property>
+		<property name = "connection.username">Your_Username</property>
 		
-		<property name ="connection.password">Samiksha1507</property>
+		<property name ="connection.password">Your_password</property>
 		
 		<property name ="hbm2ddl.auto">update</property>
 		
